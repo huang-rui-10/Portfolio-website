@@ -374,7 +374,7 @@ span3{
     font-size: 1.5rem;
 }
 .timeline{
-    align-items: center;
+    position: relative;
     max-width: 1200px;
     margin: 100px auto;
 
