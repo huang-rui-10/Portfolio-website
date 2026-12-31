@@ -365,6 +365,7 @@ span3{
     color: var(--second-bg-color);
     font-family: Impact;
     font-size: 2rem;
+    max-width: 50;
 }
 .certificates small{
     color: var(--second-bg-color);
