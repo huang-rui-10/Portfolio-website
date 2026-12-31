@@ -356,8 +356,16 @@ span3{
 .certificates{
     background-color: var(--bg-color);
 }
+.certificates h2{
+    color: #f5ecda;
+    font-family: monospace;
+    font-size: 6rem;
+}
 .timeline{
-    
+    align-items: center;
+    max-width: 1200px;
+    margin: 100px auto;
+
 }
 .contact{
     background-color: var(--bg-color);
