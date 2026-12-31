@@ -361,6 +361,16 @@ span3{
     font-family: monospace;
     font-size: 6rem;
 }
+.certificates h3{
+    color: var(--second-bg-color);
+    font-family: Impact;
+    font-size: 2rem;
+}
+.certificates small{
+    color: var(--second-bg-color);
+    font-family: Impact;
+    font-size: 1rem;
+}
 .timeline{
     align-items: center;
     max-width: 1200px;
@@ -377,11 +387,8 @@ span3{
     border: 2px solid var(--text-color);
     border-radius: 3rem;
     gap: 2rem;
-    padding: 5rem 2rem;
-    overflow: hidden;
-    cursor: pointer;
-    box-shadow: 0 0 5px var(--main-color);
-    transition: 0.3s ease;
+    padding: 2rem 2rem;
+    max-width: 300px;
 }
 .contact{
     background-color: var(--bg-color);
