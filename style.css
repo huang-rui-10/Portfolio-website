@@ -373,6 +373,10 @@ span3{
 }
 .certificates .text-box p{
     font-size: 1.5rem;
+    line-height: 1.5rem;
+    background-color: var(--main-color);
+    text-align: center;
+    
 }
 .timeline{
     position: relative;
