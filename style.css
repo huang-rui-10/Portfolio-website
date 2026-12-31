@@ -367,11 +367,21 @@ span3{
     margin: 100px auto;
 
 }
-.container{
-    padding: 10px 50px;
-    position: center;
-    width: 50%;
+.certificates-card{
     background-color: var(--second-bg-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 2px solid var(--text-color);
+    border-radius: 3rem;
+    gap: 2rem;
+    padding: 5rem 2rem;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 5px var(--main-color);
+    transition: 0.3s ease;
 }
 .contact{
     background-color: var(--bg-color);
