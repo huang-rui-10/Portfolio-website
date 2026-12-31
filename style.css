@@ -465,6 +465,14 @@ span3{
         text-align: left;
         align-items: flex-start;
     }
+    .left-side::after,
+    .right-side::after{
+        left: 10px;
+        right: auto;
+    }
+    .certificates h3{
+        font-size: 1.5rem;
+    }
 }
 .contact{
     background-color: var(--bg-color);
