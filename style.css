@@ -362,7 +362,10 @@ span3{
     font-size: 6rem;
 }
 .certificates h3{
-    color: linear-gradient(to right, var(--main-color), var(--text-color));
+    background: linear-gradient(to right, #b8dff4, #b1e6eb);
+    -webkit-background-clip: text;
+    background-clip:text;
+    color: transparent;
     font-family: Impact;
     font-size: 2rem;
     max-width: 40ch;
