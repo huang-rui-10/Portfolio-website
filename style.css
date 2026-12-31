@@ -357,19 +357,19 @@ span3{
     background-color: var(--bg-color);
 }
 .certificates h2{
-    color: #f5ecda;
+    color: var(--second-bg-color);
     font-family: monospace;
     font-size: 6rem;
 }
 .certificates h3{
-    color: var(--second-bg-color);
+    color: #f5ecda;
     font-family: Impact;
     font-size: 2rem;
     max-width: 40ch;
     overflow-wrap: break-word;
 }
 .certificates small{
-    color: var(--text-color);
+    color: var(--second-bg-color);
     font-family: Impact;
     font-size: 1.5rem;
 }
