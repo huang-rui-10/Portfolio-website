@@ -454,13 +454,17 @@ span3{
     .timeline::after{
         left: 30px;
     }
-    .text-box{
-        width: 100%;
-        padding-left: 80px;
-        padding-right: 25px;
-        font-size: 13px;
+    .certificates-card{
+        max-width: 100%;
     }
-
+    .left-side,
+    .right-side{
+        width: 100%;
+        padding-left: 50px;
+        padding-right: 15px;
+        text-align: left;
+        align-items: flex-start;
+    }
 }
 .contact{
     background-color: var(--bg-color);
