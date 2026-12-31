@@ -392,6 +392,12 @@ span3{
     padding: 2rem 2rem;
     max-width: 300px;
 }
+.left-side{
+    left: 0;
+}
+.right-side{
+    left: 50%;
+}
 .contact{
     background-color: var(--bg-color);
 }
