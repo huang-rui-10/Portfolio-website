@@ -454,6 +454,11 @@ span3{
     .timeline::after{
         left: 31px;
     }
+    .text-box{
+        width: 100%;
+        padding-left: 80px;
+        padding-right: 25px;
+    }
 }
 .contact{
     background-color: var(--bg-color);
