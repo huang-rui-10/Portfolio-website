@@ -353,7 +353,12 @@ span3{
     font-size: 1.6rem;
     color: #f5ecda;
 }
-
+.certificates{
+    background-color: var(--bg-color);
+}
+.timeline{
+    
+}
 .contact{
     background-color: var(--bg-color);
 }
