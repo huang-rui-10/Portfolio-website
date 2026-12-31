@@ -357,7 +357,7 @@ span3{
     background-color: var(--bg-color);
 }
 .certificates h2{
-    color: var(--second-bg-color);
+    color: #f5ecda;
     font-family: monospace;
     font-size: 6rem;
 }
