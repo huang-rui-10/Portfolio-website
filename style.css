@@ -398,6 +398,9 @@ span3{
     left: 0;
     text-align: right;
 }
+.left-side small{
+    right: -20px;
+}
 .right-side{
     position: relative;
     width: 50%;
