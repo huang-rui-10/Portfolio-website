@@ -371,6 +371,7 @@ span3{
     max-width: 40ch;
     overflow-wrap: break-word;
 }
+
 .timeline{
     position: relative;
     max-width: 1200px;
