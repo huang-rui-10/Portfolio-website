@@ -386,7 +386,7 @@ span3{
     align-items: center;
     justify-content: center;
     text-align: center;
-    border: 2px solid var(--text-color);
+    border: 2px solid var(--second-bg-color);
     border-radius: 3rem;
     gap: 2rem;
     padding: 2rem 2rem;
