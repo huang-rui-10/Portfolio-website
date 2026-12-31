@@ -447,6 +447,14 @@ span3{
   top: 22px;
   z-index: 1;
 }
+@media screen and (max-width: 600px){
+    .timeline{
+        margin: 50px auto;
+    }
+    .timeline::after{
+        left: 31px;
+    }
+}
 .contact{
     background-color: var(--bg-color);
 }
