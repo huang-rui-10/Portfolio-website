@@ -371,7 +371,9 @@ span3{
     max-width: 40ch;
     overflow-wrap: break-word;
 }
-
+.certificates .text-box p{
+    font-size: 1.5rem;
+}
 .timeline{
     position: relative;
     max-width: 1200px;
