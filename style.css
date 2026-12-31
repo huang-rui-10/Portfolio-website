@@ -378,7 +378,7 @@ span3{
 }
 .certificates-card .text-box p{ 
     font-size: 1.5rem;
-    font-family: Verdana;
+    font-family: Courier;
     background-color: var(--main-color);
     color: var(--second-bg-color);
     display: flex;
