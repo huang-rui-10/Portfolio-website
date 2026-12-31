@@ -413,7 +413,7 @@ span3{
     margin-top: 4px;
     margin-bottom: 10px;
 }
-.timeline ::after{
+.timeline::after{
     content: '';
     position: absolute;
     width: 5px;
@@ -428,6 +428,18 @@ span3{
 }
 .right-side::after {
   left: -12px;
+}
+.left-side::after,
+.right-side::after {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #f5ecda;
+  border: 4px solid #3b82f6;
+  border-radius: 50%;
+  top: 22px;
+  z-index: 1;
 }
 .contact{
     background-color: var(--bg-color);
