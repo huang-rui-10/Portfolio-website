@@ -417,7 +417,7 @@ span3{
     content: '';
     position: absolute;
     width: 5px;
-    background-color: linear-gradient(to bottom, var(--main-color), var(--text-color));
+    background: linear-gradient(to bottom, #2d2974, #5170b4);
     top: 0;
     bottom: 0;
     left: 50%;
