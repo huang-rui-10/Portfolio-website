@@ -101,6 +101,8 @@ section{
 }
 .home{
     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
     color: white;
     align-items: center;
     justify-content: space-between;
