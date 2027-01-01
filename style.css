@@ -183,10 +183,10 @@ span2{
     transform: rotate(5deg);
 }
 .photo-three{
-    top: 50%;
+    top: 55%;
     left: 20%;
     z-index: 3;
-    transform: rotate(-2deg);
+    transform: rotate(2deg);
 }
 @media (max-width: 900px){
     .home{
