@@ -103,8 +103,11 @@ section{
     display: flex;
     color: white;
     align-items: center;
-    justify-content: flex-start;
-    gap: 5rem;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 30px;
 }
 span2{
     background: linear-gradient(to right, var(--main-color), var(--text-color));
@@ -118,6 +121,7 @@ span2{
     flex-direction: column;
     align-items: flex-start;
     text-align: left;
+    flex: 1;
 }
 .home-content h1{
     font-size: 8rem;
@@ -142,6 +146,7 @@ span2{
     width: 500px;
     height: 450px;
     margin: 0 auto;
+    flex: 1;
 }
 .photo-one, 
 .photo-two,
