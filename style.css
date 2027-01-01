@@ -186,8 +186,21 @@ span2{
     z-index: 3;
     transform: rotate(-2deg);
 }
-@media (max-width: 600px){
+@media (max-width: 900px){
+    .home{
+        flex-direction: column;
+    }
+    .home-content h1{
+        font-size: 5rem;
+    }
+    .home-content h3{
+        font-size: 3rem;
+    }
+    .home-content p{
+        font-size: 1.5rem;
+    }
     .photos{
+        flex: none;
         width: 100%;
         max-width: 400px;
         height: 350px;
