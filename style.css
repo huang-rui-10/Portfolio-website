@@ -154,7 +154,7 @@ span2{
 .photo-two,
 .photo-three{
     position: absolute;
-    width: 55%;
+    width: 50%;
     height: 60%;
     overflow: hidden;
     border-radius: 15px;
@@ -177,13 +177,13 @@ span2{
     transform: rotate(-5deg);
 }
 .photo-two{
-    top: 5%;
-    left: 0;
+    top: 10%;
+    left: 50%;
     z-index: 2;
     transform: rotate(5deg);
 }
 .photo-three{
-    top: 0;
+    top: 50%;
     left: 20%;
     z-index: 3;
     transform: rotate(-2deg);
