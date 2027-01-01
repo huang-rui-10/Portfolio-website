@@ -239,7 +239,17 @@ span2{
     transform: rotate(-2deg);
 }
 @media (max-width: 600px){
-    
+    .photos{
+        width: 100%;
+        max-width: 400px;
+        height: 350px;
+    }
+    .photo-one,
+    .photo-two,
+    .photo-three{
+        width: 60%;
+        height: 60%;
+    }
 }
 .read-more summary {
     display: inline-block;
