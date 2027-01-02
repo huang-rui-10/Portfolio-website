@@ -199,13 +199,14 @@ span2{
         width: 100%;
     }
     .home-content h1{
+        margin-top: 4rem;
         font-size: 5rem;
     }
     .home-content h3{
-        font-size: 2rem;
+        font-size: 3rem;
     }
     .home-content p{
-        font-size: 1.5rem;
+        font-size: 2rem;
     }
     .photos{
         order: 2;
@@ -643,7 +644,7 @@ span3{
         display: block;
     }
     .home{
-        flex-direction: column-reverse;
+        flex-direction: column;
         margin: 5rem 0;
         gap: 5rem;
     }
@@ -652,7 +653,7 @@ span3{
         text-align: center;
     }
     .about{
-        flex-direction: column-reverse;
+        flex-direction: column;
         text-align: center;
     }
     .about h2{
