@@ -431,13 +431,13 @@ span2{
 .projects h2{
     color: var(--second-bg-color);
 }
-.project-card p{
+.projects-card p{
     font-size: 1.6rem;
     color: var(--second-bg-color);
+    font-family: monospace;
 }
-.project-card .btn{
-    margin-top: auto;
-    align-self: flex-start;
+.projects-card .btn{
+    align-self: center;
 }
 span3{
     background: linear-gradient(to right, var(--main-color), var(--text-color));
@@ -445,10 +445,6 @@ span3{
     background-clip:text;
     color: transparent;
     -webkit-text-stroke: 1px var(--second-bg-color);
-}
-.projects-card p{
-    font-size: 1.6rem;
-    color: #f5ecda;
 }
 .certificates{
     background-color: var(--bg-color);
