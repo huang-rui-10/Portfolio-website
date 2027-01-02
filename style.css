@@ -421,7 +421,11 @@ span2{
     color: #f5ecda;
 }
 .projects h2{
-    color: var(--second-bg-color)
+    color: var(--second-bg-color);
+}
+.project-card p{
+    font-size: 1.6rem;
+    color: var(--second-bg-color);
 }
 span3{
     background: linear-gradient(to right, var(--main-color), var(--text-color));
