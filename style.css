@@ -541,6 +541,8 @@ span3{
     .left-side,
     .right-side{
         width: 100%;
+        box-sizing: border-box;
+        left: 0;
         padding-left: 50px;
         padding-right: 15px;
         text-align: left;
@@ -548,7 +550,7 @@ span3{
     }
     .left-side::after,
     .right-side::after{
-        left: 10px;
+        left: 20px;
         right: auto;
     }
     .certificates h3{
