@@ -390,6 +390,8 @@ span2{
     grid-auto-rows: 1fr;
     width: auto;
     min-width: 0;
+    max-width: none;
+    box-sizing: border-box;
     gap: 3rem;
     row-gap: 5rem;
 }
@@ -430,6 +432,10 @@ span2{
 .project-card p{
     font-size: 1.6rem;
     color: var(--second-bg-color);
+}
+.project-card .btn{
+    margin-top: auto;
+    align-self: flex-start;
 }
 span3{
     background: linear-gradient(to right, var(--main-color), var(--text-color));
