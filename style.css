@@ -387,6 +387,7 @@ span2{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     place-items: center;
+    grid-auto-rows: 1fr;
     gap: 3rem;
     row-gap: 5rem;
 }
