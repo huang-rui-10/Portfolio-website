@@ -388,6 +388,7 @@ span2{
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     place-items: center;
     grid-auto-rows: 1fr;
+    align-items: stretch;
     width: auto;
     min-width: 0;
     max-width: none;
