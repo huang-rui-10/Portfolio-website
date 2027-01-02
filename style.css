@@ -423,6 +423,9 @@ span2{
     border-radius: 2rem;
     object-fit: cover;
 }
+.projects-card > :first-child img{
+    object-position: center 90%;
+}
 .projects-card h3{
     font-size: 3rem;
     color: #f5ecda;
