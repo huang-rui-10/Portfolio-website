@@ -188,7 +188,7 @@ span2{
     z-index: 3;
     transform: rotate(2deg);
 }
-@media (max-width: 500px){
+@media (max-width: 900px){
     .home{
         display: flex;
         flex-direction: column;
@@ -215,12 +215,6 @@ span2{
         height: auto;
         aspect-ratio: 1;
         margin: 0 auto;
-    }
-    .photo-one,
-    .photo-two,
-    .photo-three{
-        width: 60%;
-        height: 60%;
     }
 }
 .social-icons a{
