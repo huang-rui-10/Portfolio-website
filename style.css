@@ -190,7 +190,13 @@ span2{
 }
 @media (max-width: 500px){
     .home{
+        display: flex;
         flex-direction: column;
+    }
+    .home-content{
+        order: 1;
+        flex: none;
+        width: 100%;
     }
     .home-content h1{
         font-size: 5rem;
@@ -202,10 +208,13 @@ span2{
         font-size: 1.5rem;
     }
     .photos{
+        order: 2;
         flex: none;
         width: 100%;
         max-width: 400px;
-        height: 350px;
+        height: auto;
+        aspect-ratio: 1;
+        margin: 0 auto;
     }
     .photo-one,
     .photo-two,
